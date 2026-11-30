@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UrbanCart - Shop</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
+    <link rel="shortcut icon" href="images/logo.jpeg" type="image/x-icon">
+
+</head>
+
+<body class="bg-[#f5eee6] text-[#3f2b22] font-['Inter']">
+
+    <!-- SALE BAR -->
+    <div class="bg-[#4b2e22] text-white text-center text-xs py-3">
+        Seasonal Sale - Flat 40% OFF selected styles!
+        <a href="#deals" class="underline ml-1">Shop Deals</a>
+    </div>
+
+
+    <!-- HEADER -->
+    <header class="bg-[#fffaf5] border-b border-[#e7d8ca] sticky top-0 z-50 bg-white">
+
+        <div class="max-w-6xl mx-auto px-5 py-4 flex justify-between items-center">
+<a href="index.html" class="flex items-center gap-3">
+
+      <img src="images/logo.jpeg" alt=""
+           class="w-10 h-10 object-contain">
+
+      <span class="text-2xl md:text-3xl tracking-widest font-[Playfair_Display]">
+        UrbanCart
+      </span>
+
+    </a>
+
+            <nav class="hidden md:flex gap-7 text-sm">
+
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+
+            </nav>
+
+            <div class="flex gap-5 text-lg">
+
+                <a href="#wishlist">
+                    <i class="fa-regular fa-heart"></i>
+                </a>
+
+                <a href="#cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                </a>
+
+                <span class="md:hidden">
+                    <i class="fa-solid fa-bars"></i>
+                </span>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main class="max-w-6xl mx-auto bg-[#fffaf5]">
+
+
+        <!-- SHOP HERO -->
+        <section class="bg-[#ead9c9] px-6 md:px-12 py-12 bg-[url('https://i.pinimg.com/736x/d6/dd/dc/d6dddcbd1e39cf9f5820555ea030c9a1.jpg')]">
+
+            <p class="text-xs uppercase tracking-widest">
+                Find Your Perfect Style
+            </p>
+
+            <h1 class="text-4xl md:text-5xl font-bold mt-3">
+                Shop Our Collection
+            </h1>
+
+            <p class="mt-3 text-sm">
+                Everyday pieces, made to feel special.
+            </p>
+
+        </section>
+
+
+        <!-- DEALS -->
+        <section id="deals" class="px-5 md:px-10 py-8">
+
+            <h2 class="text-2xl font-bold mb-5">
+                Today's Deals
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+
+                <div class="bg-[#ead9c9] p-5">
+
+                    <p class="text-xs uppercase">Seasonal Offer</p>
+
+                    <h3 class="text-2xl font-bold mt-2">
+                        Flat 40% OFF
+                    </h3>
+
+                    <p class="text-xs mt-2">On selected styles</p>
+
+                </div>
+
+
+                <div class="bg-[#f6ece2] p-5">
+
+                    <p class="text-xs uppercase">Fresh Picks</p>
+
+                    <h3 class="text-2xl font-bold mt-2">
+                        New Arrivals
+                    </h3>
+
+                    <p class="text-xs mt-2">Discover the latest collection</p>
+
+                </div>
+
+
+                <div class="bg-[#4b2e22] text-white p-5">
+
+                    <p class="text-xs uppercase">Easy Shopping</p>
+
+                    <h3 class="text-2xl font-bold mt-2">
+                        Free Shipping
+                    </h3>
+
+                    <p class="text-xs mt-2">On orders over ₹999</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CATEGORIES -->
+        <section class="px-5 md:px-10 py-6">
+
+            <h2 class="text-2xl font-bold mb-5">
+                Categories
+            </h2>
+
+            <div class="flex flex-wrap gap-3">
+
+                <a href="#products" class="border border-[#d8c4b2] px-5 py-2 text-sm">Dresses</a>
+
+                <a href="#products" class="border border-[#d8c4b2] px-5 py-2 text-sm">Tops</a>
+
+                <a href="#products" class="border border-[#d8c4b2] px-5 py-2 text-sm">Bottoms</a>
+
+                <a href="#products" class="border border-[#d8c4b2] px-5 py-2 text-sm">Co-ords</a>
+
+                <a href="#products" class="border border-[#d8c4b2] px-5 py-2 text-sm">Bags</a>
+
+                <a href="#products" class="border border-[#d8c4b2] px-5 py-2 text-sm">Accessories</a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ALL PRODUCTS -->
+        <section id="products" class="px-5 md:px-10 py-8">
+
+            <div class="mb-6">
+
+                <h2 class="text-3xl font-bold">
+                    All Products
+                </h2>
+
+                <p class="text-xs mt-2">
+                    Choose something lovely.
+                </p>
+
+            </div>
+
+
+            <div class="grid md:grid-cols-4 gap-6">
+
+
+               
+<!-- SIDEBAR -->
+<div class="bg-[#f6ece2] p-6 h-fit sticky top-24">
+
+    <h3 class="text-xl font-bold mb-4">
+        Categories
+    </h3>
+
+    <a href="#products" class="block py-3 border-b border-[#e1cdbb] text-sm">Dresses</a>
+
+    <a href="#products" class="block py-3 border-b border-[#e1cdbb] text-sm">Tops</a>
+
+    <a href="#products" class="block py-3 border-b border-[#e1cdbb] text-sm">Bottoms</a>
+
+    <a href="#products" class="block py-3 border-b border-[#e1cdbb] text-sm">Co-ord Sets</a>
+
+    <a href="#products" class="block py-3 text-sm">Accessories</a>
+
+
+    <!-- DEALS -->
+    <h3 class="text-xl font-bold mt-7 mb-4">
+        Deals
+    </h3>
+
+    <label class="block text-sm mb-3">
+        <input type="checkbox" class="accent-[#4b2e22]">
+        Under ₹999
+    </label>
+
+    <label class="block text-sm mb-3">
+        <input type="checkbox" class="accent-[#4b2e22]">
+        Flat 40% OFF
+    </label>
+
+    <label class="block text-sm">
+        <input type="checkbox" class="accent-[#4b2e22]">
+        New Arrivals
+    </label>
+
+
+    <!-- COLORS -->
+    <h3 class="text-xl font-bold mt-7 mb-4">
+        Colors
+    </h3>
+
+    <div class="flex gap-3 flex-wrap">
+
+        <span class="w-6 h-6 rounded-full bg-[#d8b69b] border border-[#e1cdbb]"></span>
+
+        <span class="w-6 h-6 rounded-full bg-[#4b2e22]"></span>
+
+        <span class="w-6 h-6 rounded-full bg-black"></span>
+
+        <span class="w-6 h-6 rounded-full bg-[#b86d50]"></span>
+
+    </div>
+
+
+    <!-- PRICE RANGE -->
+    <h3 class="text-xl font-bold mt-7 mb-4">
+        Price Range
+    </h3>
+
+    <div class="flex items-center justify-between text-sm mb-3">
+        <span>₹500</span>
+        <span>₹5000</span>
+    </div>
+
+    <input
+        type="range"
+        min="500"
+        max="5000"
+        value="2500"
+        class="w-full accent-[#4b2e22]"
+    >
+
+    <p class="text-sm mt-3">
+        Select your budget
+    </p>
+
+
+    <!-- SIZE -->
+    <h3 class="text-xl font-bold mt-7 mb-4">
+        Size
+    </h3>
+
+    <div class="flex flex-wrap gap-2">
+
+        <button class="border border-[#e1cdbb] px-3 py-2 text-sm hover:bg-[#4b2e22] hover:text-white">
+            XS
+        </button>
+
+        <button class="border border-[#e1cdbb] px-3 py-2 text-sm hover:bg-[#4b2e22] hover:text-white">
+            S
+        </button>
+
+        <button class="border border-[#e1cdbb] px-3 py-2 text-sm hover:bg-[#4b2e22] hover:text-white">
+            M
+        </button>
+
+        <button class="border border-[#e1cdbb] px-3 py-2 text-sm hover:bg-[#4b2e22] hover:text-white">
+            L
+        </button>
+
+        <button class="border border-[#e1cdbb] px-3 py-2 text-sm hover:bg-[#4b2e22] hover:text-white">
+            XL
+        </button>
+
+    </div>
+
+
+    <!-- FEATURED -->
+    <h3 class="text-xl font-bold mt-7 mb-4">
+        Featured
+    </h3>
+
+    <div class="border-t border-[#e1cdbb] pt-4">
+
+        <p class="text-sm font-semibold">
+            Everyday Essentials
+        </p>
+
+        <p class="text-xs mt-2 leading-5">
+            Discover timeless styles made for your everyday wardrobe.
+        </p>
+
+        <a href="#products"
+           class="inline-block mt-4 text-sm font-bold underline">
+            Shop Collection
+        </a>
+
+    </div>
+
+</div>
+
+
+
+                <!-- PRODUCT CARDS -->
+                <div class="md:col-span-3 grid grid-cols-2 lg:grid-cols-3 gap-5">
+
+
+                    <!-- PRODUCT 1 -->
+                    <div>
+
+                        <div class="relative">
+
+                            <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=500&q=80"
+                                alt="Floral Dress" class="w-full h-56 object-cover">
+
+                            <a href="#wishlist" class="absolute top-3 right-3 bg-white p-2 rounded-full">
+                                <i class="fa-regular fa-heart"></i>
+                            </a>
+
+                            <span class="absolute bottom-2 left-2 bg-[#4b2e22] text-white text-xs px-3 py-1">
+                                40% OFF
+                            </span>
+
+                        </div>
+
+                        <h3 class="text-sm font-semibold mt-3">Floral Printed Dress</h3>
+
+                        <p class="text-sm mt-2">
+                            ₹1,499 <span class="line-through text-gray-500">₹2,499</span>
+                        </p>
+
+                        <a href="#cart" class="block text-center mt-3 border border-[#4b2e22] py-2 text-xs">Add to Cart</a>
+
+                    </div>
+
+
+                    <!-- PRODUCT 2 -->
+                    <div>
+
+                        <div class="relative">
+
+                            <img src="https://images.unsplash.com/photo-1591369822096-ffd140ec948f?auto=format&fit=crop&w=500&q=80"
+                                alt="Classic Shirt" class="w-full h-56 object-cover">
+
+                            <a href="#wishlist" class="absolute top-3 right-3 bg-white p-2 rounded-full">
+                                <i class="fa-regular fa-heart"></i>
+                            </a>
+
+                            <span class="absolute bottom-2 left-2 bg-[#4b2e22] text-white text-xs px-3 py-1">SALE</span>
+
+                        </div>
+
+                        <h3 class="text-sm font-semibold mt-3">Classic Shirt</h3>
+
+                        <p class="text-sm mt-2">
+                            ₹1,199 <span class="line-through text-gray-500">₹1,999</span>
+                        </p>
+
+                        <a href="#cart" class="block text-center mt-3 border border-[#4b2e22] py-2 text-xs">Add to Cart</a>
+
+                    </div>
+
+
+                    <!-- PRODUCT 3 -->
+                    <div>
+
+                        <div class="relative">
+
+                            <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=500&q=80"
+                                alt="Wide Leg Pants" class="w-full h-56 object-cover">
+
+                            <a href="#wishlist" class="absolute top-3 right-3 bg-white p-2 rounded-full">
+                                <i class="fa-regular fa-heart"></i>
+                            </a>
+
+                            <span class="absolute bottom-2 left-2 bg-[#4b2e22] text-white text-xs px-3 py-1">40% OFF</span>
+
+                        </div>
+
+                        <h3 class="text-sm font-semibold mt-3">Wide Leg Pants</h3>
+
+                        <p class="text-sm mt-2">
+                            ₹1,299 <span class="line-through text-gray-500">₹2,199</span>
+                        </p>
+
+                        <a href="#cart" class="block text-center mt-3 border border-[#4b2e22] py-2 text-xs">Add to Cart</a>
+
+                    </div>
+
+
+                    <!-- PRODUCT 4 -->
+                    <div>
+
+                        <div class="relative">
+
+                            <img src="https://i.pinimg.com/736x/af/c0/1c/afc01c35de0f30ce89e61c89016fd678.jpg"
+                                alt="Co-ord Set" class="w-full h-56 object-cover">
+
+                            <a href="#wishlist" class="absolute top-3 right-3 bg-white p-2 rounded-full">
+                                <i class="fa-regular fa-heart"></i>
+                            </a>
+
+                        </div>
+
+                        <h3 class="text-sm font-semibold mt-3">Summer Co-ord Set</h3>
+
+                        <p class="text-sm mt-2">₹1,799</p>
+
+                        <a href="#cart" class="block text-center mt-3 border border-[#4b2e22] py-2 text-xs">Add to Cart</a>
+
+                    </div>
+
+
+                    <!-- PRODUCT 5 -->
+                    <div>
+
+                        <div class="relative">
+
+                            <img src="https://images.unsplash.com/photo-1551163943-3f6a855d1153?auto=format&fit=crop&w=500&q=80"
+                                alt="Ruffle Top" class="w-full h-56 object-cover">
+
+                            <a href="#wishlist" class="absolute top-3 right-3 bg-white p-2 rounded-full">
+                                <i class="fa-regular fa-heart"></i>
+                            </a>
+
+                        </div>
+
+                        <h3 class="text-sm font-semibold mt-3">Ruffle Top</h3>
+
+                        <p class="text-sm mt-2">₹899</p>
+
+                        <a href="#cart" class="block text-center mt-3 border border-[#4b2e22] py-2 text-xs">Add to Cart</a>
+
+                    </div>
+
+
+                    <!-- PRODUCT 6 -->
+                    <div>
+
+                        <div class="relative">
+
+                            <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=500&q=80"
+                                alt="Handbag" class="w-full h-56 object-cover">
+
+                            <a href="#wishlist" class="absolute top-3 right-3 bg-white p-2 rounded-full">
+                                <i class="fa-regular fa-heart"></i>
+                            </a>
+
+                            <span class="absolute bottom-2 left-2 bg-[#4b2e22] text-white text-xs px-3 py-1">NEW</span>
+
+                        </div>
+
+                        <h3 class="text-sm font-semibold mt-3">Everyday Handbag</h3>
+
+                        <p class="text-sm mt-2">₹1,099</p>
+
+                        <a href="#cart" class="block text-center mt-3 border border-[#4b2e22] py-2 text-xs">Add to Cart</a>
+
+                    </div>
+
+
+                    <!-- PRODUCT 7 -->
+                    <div>
+
+                        <div class="relative">
+
+                            <img src="https://images.unsplash.com/photo-1566206091558-7f218b696731?auto=format&fit=crop&w=500&q=80"
+                                alt="Elegant Dress" class="w-full h-56 object-cover">
+
+                            <a href="#wishlist" class="absolute top-3 right-3 bg-white p-2 rounded-full">
+                                <i class="fa-regular fa-heart"></i>
+                            </a>
+
+                            <span class="absolute bottom-2 left-2 bg-[#4b2e22] text-white text-xs px-3 py-1">NEW</span>
+
+                        </div>
+
+                        <h3 class="text-sm font-semibold mt-3">Elegant Party Dress</h3>
+
+                        <p class="text-sm mt-2">₹1,899</p>
+
+                        <a href="#cart" class="block text-center mt-3 border border-[#4b2e22] py-2 text-xs">Add to Cart</a>
+
+                    </div>
+
+
+                    <!-- PRODUCT 8 -->
+                    <div>
+
+                        <div class="relative">
+
+                            <img src="https://i.pinimg.com/736x/37/9e/fe/379efeeb8396474517956ad8651eaa14.jpg"
+                                alt="Denim Jacket" class="w-full h-56 object-cover">
+
+                            <a href="#wishlist" class="absolute top-3 right-3 bg-white p-2 rounded-full">
+                                <i class="fa-regular fa-heart"></i>
+                            </a>
+
+                        </div>
+
+                        <h3 class="text-sm font-semibold mt-3">Casual Denim Jacket</h3>
+
+                        <p class="text-sm mt-2">₹1,599</p>
+
+                        <a href="#cart" class="block text-center mt-3 border border-[#4b2e22] py-2 text-xs">Add to Cart</a>
+
+                    </div>
+
+
+                    <!-- PRODUCT 9 -->
+                    <div>
+
+                        <div class="relative">
+
+                            <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=500&q=80"
+                                alt="Women's Heels" class="w-full h-56 object-cover">
+
+                            <a href="#wishlist" class="absolute top-3 right-3 bg-white p-2 rounded-full">
+                                <i class="fa-regular fa-heart"></i>
+                            </a>
+
+                            <span class="absolute bottom-2 left-2 bg-[#4b2e22] text-white text-xs px-3 py-1">SALE</span>
+
+                        </div>
+
+                        <h3 class="text-sm font-semibold mt-3">Classic Women's Heels</h3>
+
+                        <p class="text-sm mt-2">₹1,299</p>
+
+                        <a href="#cart" class="block text-center mt-3 border border-[#4b2e22] py-2 text-xs">Add to Cart</a>
+
+                    </div>
+
+
+                    <!-- PRODUCT 10 -->
+                    <div>
+
+                        <div class="relative">
+
+                            <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=500&q=80"
+                                alt="Sunglasses" class="w-full h-56 object-cover">
+
+                            <a href="#wishlist" class="absolute top-3 right-3 bg-white p-2 rounded-full">
+                                <i class="fa-regular fa-heart"></i>
+                            </a>
+
+                        </div>
+
+                        <h3 class="text-sm font-semibold mt-3">Classic Sunglasses</h3>
+
+                        <p class="text-sm mt-2">₹799</p>
+
+                        <a href="#cart" class="block text-center mt-3 border border-[#4b2e22] py-2 text-xs">Add to Cart</a>
+
+                    </div>
+
+
+                    <!-- PRODUCT 11 -->
+                    <div>
+
+                        <div class="relative">
+
+                            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=500&q=80"
+                                alt="Fashion Outfit" class="w-full h-56 object-cover">
+
+                            <a href="#wishlist" class="absolute top-3 right-3 bg-white p-2 rounded-full">
+                                <i class="fa-regular fa-heart"></i>
+                            </a>
+
+                            <span class="absolute bottom-2 left-2 bg-[#4b2e22] text-white text-xs px-3 py-1">NEW</span>
+
+                        </div>
+
+                        <h3 class="text-sm font-semibold mt-3">Modern Fashion Outfit</h3>
+
+                        <p class="text-sm mt-2">₹2,199</p>
+
+                        <a href="#cart" class="block text-center mt-3 border border-[#4b2e22] py-2 text-xs">Add to Cart</a>
+
+                    </div>
+
+
+                    <!-- PRODUCT 12 -->
+                    <div>
+
+                        <div class="relative">
+
+                            <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=500&q=80"
+                                alt="Winter Coat" class="w-full h-56 object-cover">
+
+                            <a href="#wishlist" class="absolute top-3 right-3 bg-white p-2 rounded-full">
+                                <i class="fa-regular fa-heart"></i>
+                            </a>
+
+                        </div>
+
+                        <h3 class="text-sm font-semibold mt-3">Premium Winter Coat</h3>
+
+                        <p class="text-sm mt-2">₹2,499</p>
+
+                        <a href="#cart" class="block text-center mt-3 border border-[#4b2e22] py-2 text-xs">Add to Cart</a>
+
+                    </div>
+
+
+                    <!-- PRODUCT 13 -->
+                    <div>
+
+                        <div class="relative">
+
+                            <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=500&q=80"
+                                alt="Cotton T-shirt" class="w-full h-56 object-cover">
+
+                            <a href="#wishlist" class="absolute top-3 right-3 bg-white p-2 rounded-full">
+                                <i class="fa-regular fa-heart"></i>
+                            </a>
+
+                            <span class="absolute bottom-2 left-2 bg-[#4b2e22] text-white text-xs px-3 py-1">20% OFF</span>
+
+                        </div>
+
+                        <h3 class="text-sm font-semibold mt-3">Casual Cotton T-shirt</h3>
+
+                        <p class="text-sm mt-2">₹699</p>
+
+                        <a href="#cart" class="block text-center mt-3 border border-[#4b2e22] py-2 text-xs">Add to Cart</a>
+
+                    </div>
+
+
+                    <!-- PRODUCT 14 -->
+                    <div>
+
+                        <div class="relative">
+
+                            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=500&q=80"
+                                alt="Designer Handbag" class="w-full h-56 object-cover">
+
+                            <a href="#wishlist" class="absolute top-3 right-3 bg-white p-2 rounded-full">
+                                <i class="fa-regular fa-heart"></i>
+                            </a>
+
+                            <span class="absolute bottom-2 left-2 bg-[#4b2e22] text-white text-xs px-3 py-1">BESTSELLER</span>
+
+                        </div>
+
+                        <h3 class="text-sm font-semibold mt-3">Designer Handbag</h3>
+
+                        <p class="text-sm mt-2">₹1,699</p>
+
+                        <a href="#cart" class="block text-center mt-3 border border-[#4b2e22] py-2 text-xs">Add to Cart</a>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- WISHLIST -->
+        <section id="wishlist" class="mx-5 md:mx-10 my-8 bg-[#ead9c9] p-6 flex justify-between items-center gap-4">
+
+            <div class="">
+
+                <h2 class="text-2xl font-bold">
+                    Your Wishlist
+                    <i class="fa-regular fa-heart"></i>
+                </h2>
+
+                <p class="text-sm mt-2">
+                    Save your favourite styles for later.
+                </p>
+
+            </div>
+
+            <a href="#products" class="bg-[#4b2e22] text-white px-4 py-3 text-xs">
+                VIEW PRODUCTS
+            </a>
+
+        </section>
+
+
+        
+
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="bg-[#4b2e22] text-[#fff8f0]">
+
+        <div class="max-w-6xl mx-auto px-5 py-10 grid grid-cols-2 md:grid-cols-4 gap-8">
+
+
+            <!-- BRAND -->
+            <div>
+
+                <a href="index.html" class="flex items-center gap-3">
+    <img src="images/logo.jpeg" alt="UrbanCart Logo"
+         class="w-8 h-8 object-contain">
+
+    <span class="text-2xl tracking-widest font-semibold">
+        UrbanCart
+    </span>
+</a>
+                <p class="text-xs mt-3">
+                    Fashion for every day.
+                </p>
+
+                <div class="flex gap-4 mt-5 text-lg">
+
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-pinterest"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- QUICK LINKS -->
+            <div>
+
+                <h3 class="text-sm font-semibold mb-4">Quick Links</h3>
+
+                <a href="index.html" class="block text-xs mb-3">Home</a>
+
+                <a href="shop.html" class="block text-xs mb-3">Shop</a>
+
+                <a href="about.html" class="block text-xs mb-3">About Us</a>
+
+                <a href="contact.html" class="block text-xs">Contact</a>
+
+            </div>
+
+
+            <!-- CUSTOMER CARE -->
+            <div>
+
+                <h3 class="text-sm font-semibold mb-4">Customer Care</h3>
+
+                <p class="text-xs mb-3">FAQs</p>
+
+                <p class="text-xs mb-3">Shipping</p>
+
+                <p class="text-xs">Returns</p>
+
+            </div>
+
+
+            <!-- NEWSLETTER -->
+            <div>
+
+                <h3 class="text-sm font-semibold mb-4">Newsletter</h3>
+
+                <p class="text-xs mb-3">
+                    Get exclusive offers.
+                </p>
+
+                <form>
+
+                    <input type="email" placeholder="Your email"
+                        class="w-full p-3 text-xs text-[#3f2b22]">
+
+                    <button class="mt-3 bg-[#ead9c9] text-[#4b2e22] px-4 py-2 text-xs">
+                        Subscribe
+                    </button>
+
+                </form>
+
+            </div>
+
+
+        </div>
+
+
+    </footer>
+
+
+</body>
+
+</html>
+

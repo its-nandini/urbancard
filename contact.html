@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | UrbanCart</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
+
+    <!-- Google Font: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" type="images/logo.jpeg" href="favicon.png">
+
+</head>
+
+<body class="bg-[#f5eee6] txt-[#3f2b22] font-[Inter]">
+
+    <!-- Sale Bar -->
+    <div class="bg-[#4b2e22] text-white text-center text-xs py-2">
+        Seasonal Sale — Flat 40% OFF selected styles!
+    </div>
+
+    <!-- Header (Same as your original header) -->
+    <header class="bg-[#fffaf5] border-b border-[#e7d8ca] sticky top-0 z-50 bg-white">e
+
+        <div class="max-w-6xl mx-auto px-5 py-4 flex justify-between items-center">
+
+            <a href="index.html" class="flex items-center gap-3">
+
+                <img src="images/logo.jpeg" alt="UrbanCart Logo"
+                    class="w-10 h-10 object-contain">
+
+                <span class="text-2xl md:text-3xl tracking-widest font-semibold">
+                    UrbanCart
+                </span>
+
+            </a>
+
+            <nav class="hidden md:flex gap-7 text-sm">
+
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+
+            </nav>
+
+            <div class="flex gap-5 text-lg">
+
+                <a href="#wishlist">
+                    <i class="fa-regular fa-heart"></i>
+                </a>
+
+                <a href="#cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                </a>
+
+                <span class="md:hidden">
+                    <i class="fa-solid fa-bars"></i>
+                </span>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-6xl mx-auto bg-[#fffaf5]">
+
+        <!-- Hero Section -->
+        <section class="bg-[#ead9c9] px-6 md:px-12 py-12 bg-[url('https://i.pinimg.com/736x/d6/dd/dc/d6dddcbd1e39cf9f5820555ea030c9a1.jpg')]">
+
+            <p class="text-xs uppercase tracking-widest">
+                We'd love to hear from you
+            </p>
+
+            <h1 class="text-4xl md:text-5xl font-bold mt-3">
+                Contact Us
+            </h1>
+
+            <p class="text-sm mt-3">
+                Questions, feedback or a little help? We're here.
+            </p>
+
+        </section>
+
+        <!-- Contact Information and Form -->
+        <section class="px-5 md:px-10 py-10 grid md:grid-cols-2 gap-6">
+
+            <!-- Contact Information -->
+            <div class="bg-[#f6ece2] p-6 md:p-8">
+
+                <h2 class="text-3xl font-semibold">
+                    Get in Touch
+                </h2>
+
+                <p class="text-sm mt-4 leading-6">
+                    Reach out to us for help with your order or any
+                    questions about our collection.
+                </p>
+
+                <!-- Contact Details -->
+                <div class="mt-7 space-y-5 text-sm">
+
+                    <p>
+                        <i class="fa-solid fa-phone mr-3"></i>
+                        +91 98765 43210
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-envelope mr-3"></i>
+                        hello@urbancart.com
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-location-dot mr-3"></i>
+                        Jaipur, Rajasthan, India
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-clock mr-3"></i>
+                        Mon - Sat, 10 AM - 6 PM
+                    </p>
+
+                </div>
+
+                <!-- Social Media -->
+                <h3 class="text-xl font-semibold mt-8">
+                    Follow Us
+                </h3>
+
+                <div class="flex gap-5 mt-4 text-xl">
+
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-pinterest"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Contact Form -->
+            <div class="border border-[#e7d8ca] p-6 md:p-8">
+
+                <h2 class="text-3xl font-semibold mb-5">
+                    Send a Message
+                </h2>
+
+                <form action="#" method="get">
+
+                    <!-- Name -->
+                    <label for="name" class="block text-xs mb-2">
+                        Your Name
+                    </label>
+
+                    <input
+                        id="name"
+                        name="name"
+                        type="text"
+                        placeholder="Enter your name"
+                        class="w-full border border-[#d8c4b2] bg-[#fffaf5] px-3 py-3 text-sm mb-4 outline-none">
+
+                    <!-- Email -->
+                    <label for="email" class="block text-xs mb-2">
+                        Your Email
+                    </label>
+
+                    <input
+                        id="email"
+                        name="email"
+                        type="email"
+                        placeholder="Enter your email"
+                        class="w-full border border-[#d8c4b2] bg-[#fffaf5] px-3 py-3 text-sm mb-4 outline-none">
+
+                    <!-- Subject -->
+                    <label for="subject" class="block text-xs mb-2">
+                        Subject
+                    </label>
+
+                    <input
+                        id="subject"
+                        name="subject"
+                        type="text"
+                        placeholder="What is it about?"
+                        class="w-full border border-[#d8c4b2] bg-[#fffaf5] px-3 py-3 text-sm mb-4 outline-none">
+
+                    <!-- Message -->
+                    <label for="message" class="block text-xs mb-2">
+                        Your Message
+                    </label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        placeholder="Write your message..."
+                        class="w-full border border-[#d8c4b2] bg-[#fffaf5] px-3 py-3 text-sm mb-4 outline-none"></textarea>
+
+                    <!-- Submit Button -->
+                    <button
+                        type="submit"
+                        class="w-full bg-[#4b2e22] text-white py-3 text-xs hover:bg-[#6b4635]">
+
+                        SEND MESSAGE
+                        <i class="fa-solid fa-arrow-right ml-2"></i>
+
+                    </button>
+
+                    <p class="text-xs mt-3 text-gray-600">
+                        This form is for design practice. It does not
+                        send messages without a backend.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <!-- Help Section -->
+        <section class="px-5 md:px-10 pb-10">
+
+            <div class="bg-[#ead9c9] p-8 text-center">
+
+                <i class="fa-solid fa-headset text-3xl"></i>
+
+                <h2 class="text-2xl font-semibold mt-4">
+                    Need Help With an Order?
+                </h2>
+
+                <p class="text-sm mt-3">
+                    Please keep your order number ready when contacting customer care.
+                </p>
+
+                <a href="shop.html"
+                    class="inline-block mt-5 underline text-sm">
+
+                    Continue Shopping
+                    <i class="fa-solid fa-arrow-right ml-2"></i>
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#4b2e22] text-[#fff8f0]">
+
+        <div class="max-w-6xl mx-auto px-5 py-10 grid grid-cols-2 md:grid-cols-4 gap-8">
+
+            <!-- Brand -->
+            <div>
+
+                <a href="index.html" class="flex items-center gap-3">
+    <img src="images/logo.jpeg" alt="UrbanCart Logo"
+         class="w-8 h-8 object-contain">
+
+    <span class="text-2xl tracking-widest font-semibold">
+        UrbanCart
+    </span>
+</a>
+
+                <p class="text-xs mt-3">
+                    Fashion for every day.
+                </p>
+
+                <div class="flex gap-4 mt-5 text-lg">
+
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-pinterest"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+
+                <h3 class="text-sm font-semibold mb-4">
+                    Quick Links
+                </h3>
+
+                <a class="block text-xs mb-3" href="index.html">Home</a>
+                <a class="block text-xs mb-3" href="shop.html">Shop</a>
+                <a class="block text-xs mb-3" href="about.html">About Us</a>
+                <a class="block text-xs" href="contact.html">Contact</a>
+
+            </div>
+
+            <!-- Customer Care -->
+            <div>
+
+                <h3 class="text-sm font-semibold mb-4">
+                    Customer Care
+                </h3>
+
+                <p class="text-xs mb-3">FAQs</p>
+                <p class="text-xs mb-3">Shipping</p>
+                <p class="text-xs">Returns</p>
+
+            </div>
+
+            <!-- Newsletter -->
+            <div>
+
+                <h3 class="text-sm font-semibold mb-4">
+                    Newsletter
+                </h3>
+
+                <p class="text-xs mb-3">
+                    Get exclusive offers.
+                </p>
+
+                <form>
+
+                    <input
+                        type="email"
+                        placeholder="Your email"
+                        class="w-full p-3 text-xs text-[#3f2b22] outline-none">
+
+                    <button
+                        class="mt-3 bg-[#ead9c9] text-[#4b2e22] px-5 py-3 text-xs">
+
+                        Subscribe
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+      
+    </footer>
+
+</body>
+</html>
